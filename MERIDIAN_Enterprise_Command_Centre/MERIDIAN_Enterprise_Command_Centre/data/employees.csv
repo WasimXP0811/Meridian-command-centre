@@ -1,0 +1,22 @@
+employee_id,name,department,role,manager_id,on_leave,delegate_id
+E001,Demo Employee 01,Engineering,Employee,E001,false,E002
+E002,Demo Employee 02,Operations,Employee,E001,false,E003
+E003,Demo Employee 03,Finance,Manager,E002,false,E004
+E004,Demo Employee 04,Procurement,Employee,E003,false,E005
+E005,Demo Employee 05,Quality,Employee,E004,false,E006
+E006,Demo Employee 06,IT,Manager,E005,true,E007
+E007,Demo Employee 07,Human Resources,Employee,E006,false,E008
+E008,Demo Employee 08,Engineering,Employee,E007,false,E009
+E009,Demo Employee 09,Operations,Manager,E008,false,E010
+E010,Demo Employee 10,Finance,Employee,E009,false,E011
+E011,Demo Employee 11,Procurement,Employee,E010,false,E012
+E012,Demo Employee 12,Quality,Manager,E011,false,E013
+E013,Demo Employee 13,IT,Employee,E012,false,E014
+E014,Demo Employee 14,Human Resources,Employee,E013,true,E015
+E015,Demo Employee 15,Engineering,Manager,E014,false,E016
+E016,Demo Employee 16,Operations,Employee,E015,false,E017
+E017,Demo Employee 17,Finance,Employee,E016,false,E018
+E018,Demo Employee 18,Procurement,Manager,E017,false,E019
+E019,Demo Employee 19,Quality,Employee,E018,false,E020
+E020,Demo Employee 20,IT,Employee,E019,false,E021
+E021,Demo Employee 21,Human Resources,Manager,E020,false,E021

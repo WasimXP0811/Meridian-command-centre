@@ -1,0 +1,71 @@
+department,ready_wait_hours,processing_hours,sla_met
+Engineering,2,3,false
+Operations,9,14,true
+Finance,16,25,true
+Procurement,23,36,true
+Quality,30,3,true
+IT,37,14,false
+Human Resources,6,25,true
+Engineering,13,36,true
+Operations,20,3,true
+Finance,27,14,true
+Procurement,34,25,false
+Quality,3,36,true
+IT,10,3,true
+Human Resources,17,14,true
+Engineering,24,25,true
+Operations,31,36,false
+Finance,38,3,true
+Procurement,7,14,true
+Quality,14,25,true
+IT,21,36,true
+Human Resources,28,3,false
+Engineering,35,14,true
+Operations,4,25,true
+Finance,11,36,true
+Procurement,18,3,true
+Quality,25,14,false
+IT,32,25,true
+Human Resources,39,36,true
+Engineering,8,3,true
+Operations,15,14,true
+Finance,22,25,false
+Procurement,29,36,true
+Quality,36,3,true
+IT,5,14,true
+Human Resources,12,25,true
+Engineering,19,36,false
+Operations,26,3,true
+Finance,33,14,true
+Procurement,2,25,true
+Quality,9,36,true
+IT,16,3,false
+Human Resources,23,14,true
+Engineering,30,25,true
+Operations,37,36,true
+Finance,6,3,true
+Procurement,13,14,false
+Quality,20,25,true
+IT,27,36,true
+Human Resources,34,3,true
+Engineering,3,14,true
+Operations,10,25,false
+Finance,17,36,true
+Procurement,24,3,true
+Quality,31,14,true
+IT,38,25,true
+Human Resources,7,36,false
+Engineering,14,3,true
+Operations,21,14,true
+Finance,28,25,true
+Procurement,35,36,true
+Quality,4,3,false
+IT,11,14,true
+Human Resources,18,25,true
+Engineering,25,36,true
+Operations,32,3,true
+Finance,39,14,false
+Procurement,8,25,true
+Quality,15,36,true
+IT,22,3,true
+Human Resources,29,14,true

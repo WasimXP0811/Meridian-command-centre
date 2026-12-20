@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P01",
+    "title": "Vendor eligibility",
+    "description": "Vendor must be approved before a purchase commitment.",
+    "category": "Vendor governance",
+    "requirement": "Reject blacklisted vendors; route pending vendors for onboarding."
+  },
+  {
+    "id": "P02",
+    "title": "Competitive quotations",
+    "description": "Obtain at least three comparable quotations above \u20b91,00,000.",
+    "category": "Sourcing",
+    "requirement": "Attach three dated quotations or record an approved exception."
+  },
+  {
+    "id": "P03",
+    "title": "Budget availability",
+    "description": "Requests must fit the department's approved Q4 budget.",
+    "category": "Financial control",
+    "requirement": "Check committed plus requested amount against budget."
+  },
+  {
+    "id": "P04",
+    "title": "Approval authority",
+    "description": "Higher-value purchases require the appropriate approval level.",
+    "category": "Delegation of authority",
+    "requirement": "Route requests to an authorised approver for the amount band."
+  },
+  {
+    "id": "P05",
+    "title": "Duplicate purchases",
+    "description": "Potentially duplicate requests require review before approval.",
+    "category": "Spend integrity",
+    "requirement": "Compare vendor, category, description and nearby request dates."
+  },
+  {
+    "id": "P06",
+    "title": "Purchase splitting",
+    "description": "Related purchases must not be split to bypass approval thresholds.",
+    "category": "Spend integrity",
+    "requirement": "Aggregate related requests within the review window."
+  },
+  {
+    "id": "P07",
+    "title": "Separation of duties",
+    "description": "Requester cannot be the final approver of their own request.",
+    "category": "Internal controls",
+    "requirement": "Route to an independent approver."
+  },
+  {
+    "id": "P08",
+    "title": "Supporting evidence",
+    "description": "Business justification and required evidence must be attached.",
+    "category": "Documentation",
+    "requirement": "Request missing documents before advancing."
+  },
+  {
+    "id": "P09",
+    "title": "Receiving confirmation",
+    "description": "Payment readiness requires evidence of receipt or service completion.",
+    "category": "Accounts payable",
+    "requirement": "Attach goods receipt or service acceptance."
+  },
+  {
+    "id": "P10",
+    "title": "Audit retention",
+    "description": "Decisions and material changes must be traceable.",
+    "category": "Compliance",
+    "requirement": "Record actor, timestamp, action and reason."
+  }
+]

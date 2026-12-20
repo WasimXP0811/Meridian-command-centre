@@ -1,0 +1,9 @@
+{
+  "company_name": "Meridian Components Pvt Ltd",
+  "company_type": "Fictional industrial components company",
+  "employee_count": 120,
+  "department_count": 7,
+  "period": "2026 Q4",
+  "currency": "INR",
+  "data_notice": "DEMO SEED DATA. Replace/import the official CodeBharat PS2 Mock Company Kit to use source-of-truth records."
+}

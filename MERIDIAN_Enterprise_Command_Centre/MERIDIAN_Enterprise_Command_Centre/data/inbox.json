@@ -1,0 +1,819 @@
+{
+  "requests": [
+    {
+      "request_id": "MR-2026-001",
+      "title": "CNC tooling replacement",
+      "department": "Engineering",
+      "requester_id": "E001",
+      "requester": "Demo Employee 01",
+      "vendor_id": "V001",
+      "vendor": "Apex Industrial Supply",
+      "amount": 42000,
+      "status": "Pending",
+      "priority": "High",
+      "created_at": "2026-12-01",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E004",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E001",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-002",
+      "title": "Electrical panel spares",
+      "department": "Operations",
+      "requester_id": "E002",
+      "requester": "Demo Employee 02",
+      "vendor_id": "V002",
+      "vendor": "Northstar Components",
+      "amount": 87500,
+      "status": "Approved",
+      "priority": "Medium",
+      "created_at": "2026-12-02",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E005",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E002",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-003",
+      "title": "Quality inspection sensors",
+      "department": "Finance",
+      "requester_id": "E003",
+      "requester": "Demo Employee 03",
+      "vendor_id": "V003",
+      "vendor": "Vector Precision Works",
+      "amount": 124000,
+      "status": "Rejected",
+      "priority": "Low",
+      "created_at": "2026-12-03",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E006",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E003",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-004",
+      "title": "Network switch refresh",
+      "department": "Procurement",
+      "requester_id": "E004",
+      "requester": "Demo Employee 04",
+      "vendor_id": "V004",
+      "vendor": "BluePeak Systems",
+      "amount": 186000,
+      "status": "In Review",
+      "priority": "High",
+      "created_at": "2026-12-04",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E007",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E004",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-005",
+      "title": "PPE replenishment",
+      "department": "Quality",
+      "requester_id": "E005",
+      "requester": "Demo Employee 05",
+      "vendor_id": "V005",
+      "vendor": "Crestline Materials",
+      "amount": 265000,
+      "status": "Pending",
+      "priority": "Medium",
+      "created_at": "2026-12-05",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E008",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E005",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-006",
+      "title": "Hydraulic seal kits",
+      "department": "IT",
+      "requester_id": "E006",
+      "requester": "Demo Employee 06",
+      "vendor_id": "V006",
+      "vendor": "Orion Tools & Parts",
+      "amount": 72000,
+      "status": "Approved",
+      "priority": "Low",
+      "created_at": "2026-12-06",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E009",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E006",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-007",
+      "title": "Calibration service",
+      "department": "Human Resources",
+      "requester_id": "E007",
+      "requester": "Demo Employee 07",
+      "vendor_id": "V007",
+      "vendor": "Summit Electricals",
+      "amount": 148000,
+      "status": "Rejected",
+      "priority": "High",
+      "created_at": "2026-12-07",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E010",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E007",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-008",
+      "title": "CNC tooling replacement",
+      "department": "Engineering",
+      "requester_id": "E008",
+      "requester": "Demo Employee 08",
+      "vendor_id": "V008",
+      "vendor": "Delta Fabrication",
+      "amount": 42000,
+      "status": "In Review",
+      "priority": "Medium",
+      "created_at": "2026-12-08",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E011",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E008",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-009",
+      "title": "Electrical panel spares",
+      "department": "Operations",
+      "requester_id": "E009",
+      "requester": "Demo Employee 09",
+      "vendor_id": "V001",
+      "vendor": "Apex Industrial Supply",
+      "amount": 87500,
+      "status": "Pending",
+      "priority": "Low",
+      "created_at": "2026-12-09",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E012",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E009",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-010",
+      "title": "Quality inspection sensors",
+      "department": "Finance",
+      "requester_id": "E010",
+      "requester": "Demo Employee 10",
+      "vendor_id": "V002",
+      "vendor": "Northstar Components",
+      "amount": 124000,
+      "status": "Approved",
+      "priority": "High",
+      "created_at": "2026-12-10",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E013",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E010",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-011",
+      "title": "Network switch refresh",
+      "department": "Procurement",
+      "requester_id": "E011",
+      "requester": "Demo Employee 11",
+      "vendor_id": "V003",
+      "vendor": "Vector Precision Works",
+      "amount": 186000,
+      "status": "Rejected",
+      "priority": "Medium",
+      "created_at": "2026-12-11",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E014",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E011",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-012",
+      "title": "PPE replenishment",
+      "department": "Quality",
+      "requester_id": "E012",
+      "requester": "Demo Employee 12",
+      "vendor_id": "V004",
+      "vendor": "BluePeak Systems",
+      "amount": 265000,
+      "status": "In Review",
+      "priority": "Low",
+      "created_at": "2026-12-12",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E015",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E012",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-013",
+      "title": "Hydraulic seal kits",
+      "department": "IT",
+      "requester_id": "E013",
+      "requester": "Demo Employee 13",
+      "vendor_id": "V005",
+      "vendor": "Crestline Materials",
+      "amount": 72000,
+      "status": "Pending",
+      "priority": "High",
+      "created_at": "2026-12-13",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E016",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E013",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-014",
+      "title": "Calibration service",
+      "department": "Human Resources",
+      "requester_id": "E014",
+      "requester": "Demo Employee 14",
+      "vendor_id": "V006",
+      "vendor": "Orion Tools & Parts",
+      "amount": 148000,
+      "status": "Approved",
+      "priority": "Medium",
+      "created_at": "2026-12-14",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E017",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E014",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-015",
+      "title": "CNC tooling replacement",
+      "department": "Engineering",
+      "requester_id": "E015",
+      "requester": "Demo Employee 15",
+      "vendor_id": "V007",
+      "vendor": "Summit Electricals",
+      "amount": 42000,
+      "status": "Rejected",
+      "priority": "Low",
+      "created_at": "2026-12-15",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E018",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E015",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-016",
+      "title": "Electrical panel spares",
+      "department": "Operations",
+      "requester_id": "E016",
+      "requester": "Demo Employee 16",
+      "vendor_id": "V008",
+      "vendor": "Delta Fabrication",
+      "amount": 87500,
+      "status": "In Review",
+      "priority": "High",
+      "created_at": "2026-12-01",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E019",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E016",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-017",
+      "title": "Quality inspection sensors",
+      "department": "Finance",
+      "requester_id": "E017",
+      "requester": "Demo Employee 17",
+      "vendor_id": "V001",
+      "vendor": "Apex Industrial Supply",
+      "amount": 124000,
+      "status": "Pending",
+      "priority": "Medium",
+      "created_at": "2026-12-02",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E020",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E017",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-018",
+      "title": "Network switch refresh",
+      "department": "Procurement",
+      "requester_id": "E018",
+      "requester": "Demo Employee 18",
+      "vendor_id": "V002",
+      "vendor": "Northstar Components",
+      "amount": 186000,
+      "status": "Approved",
+      "priority": "Low",
+      "created_at": "2026-12-03",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E021",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E018",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-019",
+      "title": "PPE replenishment",
+      "department": "Quality",
+      "requester_id": "E019",
+      "requester": "Demo Employee 19",
+      "vendor_id": "V003",
+      "vendor": "Vector Precision Works",
+      "amount": 265000,
+      "status": "Rejected",
+      "priority": "High",
+      "created_at": "2026-12-04",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E001",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E019",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-020",
+      "title": "Hydraulic seal kits",
+      "department": "IT",
+      "requester_id": "E020",
+      "requester": "Demo Employee 20",
+      "vendor_id": "V004",
+      "vendor": "BluePeak Systems",
+      "amount": 72000,
+      "status": "In Review",
+      "priority": "Medium",
+      "created_at": "2026-12-05",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E002",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E020",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-021",
+      "title": "Calibration service",
+      "department": "Human Resources",
+      "requester_id": "E021",
+      "requester": "Demo Employee 21",
+      "vendor_id": "V005",
+      "vendor": "Crestline Materials",
+      "amount": 148000,
+      "status": "Pending",
+      "priority": "Low",
+      "created_at": "2026-12-06",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E003",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E021",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-022",
+      "title": "CNC tooling replacement",
+      "department": "Engineering",
+      "requester_id": "E001",
+      "requester": "Demo Employee 01",
+      "vendor_id": "V006",
+      "vendor": "Orion Tools & Parts",
+      "amount": 42000,
+      "status": "Approved",
+      "priority": "High",
+      "created_at": "2026-12-07",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E004",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E001",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-023",
+      "title": "Electrical panel spares",
+      "department": "Operations",
+      "requester_id": "E002",
+      "requester": "Demo Employee 02",
+      "vendor_id": "V007",
+      "vendor": "Summit Electricals",
+      "amount": 87500,
+      "status": "Rejected",
+      "priority": "Medium",
+      "created_at": "2026-12-08",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E005",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E002",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-024",
+      "title": "Quality inspection sensors",
+      "department": "Finance",
+      "requester_id": "E003",
+      "requester": "Demo Employee 03",
+      "vendor_id": "V008",
+      "vendor": "Delta Fabrication",
+      "amount": 124000,
+      "status": "In Review",
+      "priority": "Low",
+      "created_at": "2026-12-09",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E006",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E003",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-025",
+      "title": "Network switch refresh",
+      "department": "Procurement",
+      "requester_id": "E004",
+      "requester": "Demo Employee 04",
+      "vendor_id": "V001",
+      "vendor": "Apex Industrial Supply",
+      "amount": 186000,
+      "status": "Pending",
+      "priority": "High",
+      "created_at": "2026-12-10",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E007",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E004",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-026",
+      "title": "PPE replenishment",
+      "department": "Quality",
+      "requester_id": "E005",
+      "requester": "Demo Employee 05",
+      "vendor_id": "V002",
+      "vendor": "Northstar Components",
+      "amount": 265000,
+      "status": "Approved",
+      "priority": "Medium",
+      "created_at": "2026-12-11",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E008",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E005",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-027",
+      "title": "Hydraulic seal kits",
+      "department": "IT",
+      "requester_id": "E006",
+      "requester": "Demo Employee 06",
+      "vendor_id": "V003",
+      "vendor": "Vector Precision Works",
+      "amount": 72000,
+      "status": "Rejected",
+      "priority": "Low",
+      "created_at": "2026-12-12",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E009",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E006",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-028",
+      "title": "Calibration service",
+      "department": "Human Resources",
+      "requester_id": "E007",
+      "requester": "Demo Employee 07",
+      "vendor_id": "V004",
+      "vendor": "BluePeak Systems",
+      "amount": 148000,
+      "status": "In Review",
+      "priority": "High",
+      "created_at": "2026-12-13",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [
+        "quotation_1.pdf"
+      ],
+      "evidence_complete": false,
+      "approver_id": "E010",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E007",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-029",
+      "title": "CNC tooling replacement",
+      "department": "Engineering",
+      "requester_id": "E008",
+      "requester": "Demo Employee 08",
+      "vendor_id": "V005",
+      "vendor": "Crestline Materials",
+      "amount": 42000,
+      "status": "Pending",
+      "priority": "Medium",
+      "created_at": "2026-12-14",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E011",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E008",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-030",
+      "title": "Electrical panel spares",
+      "department": "Operations",
+      "requester_id": "E009",
+      "requester": "Demo Employee 09",
+      "vendor_id": "V006",
+      "vendor": "Orion Tools & Parts",
+      "amount": 87500,
+      "status": "Approved",
+      "priority": "Low",
+      "created_at": "2026-12-15",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E012",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E009",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-031",
+      "title": "Quality inspection sensors",
+      "department": "Finance",
+      "requester_id": "E010",
+      "requester": "Demo Employee 10",
+      "vendor_id": "V007",
+      "vendor": "Summit Electricals",
+      "amount": 124000,
+      "status": "Rejected",
+      "priority": "High",
+      "created_at": "2026-12-01",
+      "justification": "Demo business justification for operational continuity and component availability.",
+      "evidence": [],
+      "evidence_complete": true,
+      "approver_id": "E013",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "E010",
+          "at": "2026-12-08T10:00:00",
+          "reason": "Request submitted for review."
+        }
+      ]
+    },
+    {
+      "request_id": "MR-2026-032",
+      "title": "Dashboard smoke test request",
+      "department": "Engineering",
+      "requester": "Demo Employee 01",
+      "requester_id": "EMP-DEMO",
+      "vendor": "Demo supplier",
+      "vendor_id": "",
+      "amount": 1234.0,
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-12-20",
+      "justification": "Testing employee submission workflow.",
+      "evidence": [],
+      "evidence_complete": false,
+      "approver_id": "",
+      "history": [
+        {
+          "action": "Submitted",
+          "actor": "Demo Employee 01",
+          "at": "2026-12-20T02:12:02.116876+00:00",
+          "reason": "Employee submitted a new purchase request."
+        }
+      ]
+    }
+  ],
+  "data_notice": "All 31 records are provisional synthetic demo records, not the official CodeBharat kit."
+}
